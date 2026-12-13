@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { useParams, useSearchParams } from 'react-router-dom';
+import { useParams, useSearchParams } from 'react-router';
 import { ButtonBackToHome } from '../components/ButtonBackToHome';
 import { useToast } from '../context/ToastContext';
 import { MovieListActions } from '../components/MovieListActions';
