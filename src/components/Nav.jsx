@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router';
 import { useUserListsContext } from '../context/UserListsContext';
 
 const NavLink = ({ to, children, pathname, onClick }) => (

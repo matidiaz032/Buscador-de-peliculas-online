@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from 'react-router';
 import { useGenres } from '../hooks/useGenres';
 import { useToast } from '../context/ToastContext';
 import { getRandomMovie, searchCompanies, searchPeople } from '../services/movieApi';

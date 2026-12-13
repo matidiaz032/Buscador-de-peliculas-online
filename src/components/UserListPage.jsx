@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 import { Title } from './Title';
 import { PageHead } from './PageHead';
 import { MoviesList } from './MoviesList';
