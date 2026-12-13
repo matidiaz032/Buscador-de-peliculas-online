@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router';
 import { Title } from '../components/Title';
 import { SearchForm } from '../components/SearchForm';
 import { MoviesList } from '../components/MoviesList';
