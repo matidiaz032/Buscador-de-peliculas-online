@@ -1,5 +1,5 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from 'react-router';
 
 export const StatsCards = ({ favorites, watchlist, watched, ratings }) => {
   const ratedCount = Object.keys(ratings || {}).length;
