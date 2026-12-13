@@ -1,0 +1,10 @@
+# Netlify: build de Vite (sale a dist/, no a build/ como en Create React App)
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA: cualquier ruta la resuelve el router del cliente
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
